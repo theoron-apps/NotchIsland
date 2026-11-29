@@ -8,6 +8,7 @@
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/theoron-apps/NotchIsland/total?style=flat-square&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&labelColor=26262C&color=3C3C44&logo=github&logoColor=white" alt="скачиваний"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-3C3C44?style=flat-square&labelColor=26262C&logo=apple&logoColor=white" alt="macOS 15+">
   <a href="https://t.me/TheoronApps"><img src="https://img.shields.io/badge/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8-@TheoronApps-3C3C44?style=flat-square&labelColor=26262C&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://theoron.app/ru/notchisland"><img src="https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-theoron.app-3C3C44?style=flat-square&labelColor=26262C&logo=safari&logoColor=white" alt="theoron.app"></a>
 </p>
 
 <p align="center">
