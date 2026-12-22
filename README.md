@@ -22,6 +22,12 @@
 
 ---
 
+## What's new in 7.2
+
+- **One-click updates.** Click **Install**, and the island downloads the new version, checks its signature, replaces the app and reopens. Works for updates after 7.2.
+- **Square covers for music from YouTube**, like in the regular player. Regular videos keep the wide frame.
+- **A tidier pill** on displays without a notch: large artwork for a new song and compact notifications, with no empty space for a notch.
+
 ## What's new in 7.1
 
 - **A pill in the menu bar** on Macs without a notch and on external displays. The island no longer imitates a notch there or overlaps windows.
@@ -200,7 +206,11 @@ Since 6.1 NotchIsland is no longer sandboxed. macOS lets only an administrator p
 
 ## Update
 
-NotchIsland checks for a new version when it launches and once a day. When one is out, the island offers to **Download** it, remind you **Later** or **Skip** that version. Open the new DMG and replace the app in Applications — your settings are kept, and the island shows what's new.
+NotchIsland checks for a new version when it launches and once a day. When one is out, the island offers to **Install** it, remind you **Later** or **Skip** that version.
+
+Since 7.2 updates take one click: the island downloads the new version from GitHub, checks its checksum and signature, replaces the app and reopens. Your settings are kept. If it can't replace the app itself, it opens the DMG so you can drag NotchIsland to Applications.
+
+Updating from 7.1 or earlier, including to 7.2, is still done by hand: open the new DMG and replace the app in Applications.
 
 You can turn the checks off or check manually in **Settings → What's new → Updates**.
 
