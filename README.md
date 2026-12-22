@@ -22,6 +22,12 @@
 
 ---
 
+## What's new in 7.1
+
+- **A pill in the menu bar** on Macs without a notch and on external displays. The island no longer imitates a notch there or overlaps windows.
+- **The glow follows the island's edge** in every shape, and stays attached to it on the beat.
+- **The process list closes right away** instead of going back to the old stats page, which is gone.
+
 ## What's new in 7.0
 
 - **Glass drop menu.** Right-click the island to get a glass drop with your buttons and live widgets. Arrange it like Control Center.
