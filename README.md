@@ -22,6 +22,14 @@
 
 ---
 
+## What's new in 7.4
+
+- **Cables and drives.** Plug in an external drive, and the island draws the cable with the drive's name and connection speed. The cable turns orange if the drive can go faster, or if your charger gives less power than your Mac uses.
+- **Update progress in the island.** A slider with a percentage runs from download to replacing the app. After reopening, the island shows the new version and build. If an update fails, it tells you why.
+- **Lower processor load.** Endless animations, such as a working agent or an incoming call, are now drawn by the system.
+- **Smooth scrolling in Settings**, including the What's New page.
+- **Honest fan diagnostics.** **Test** changes the fan speed and sees whether the fans respond, and the card explains why the limit isn't active.
+
 ## What's new in 7.3
 
 - **A new “Like iPhone” equalizer.** Six bars take their colors from the blurred cover, grow from the center and move with the real sound.
@@ -80,6 +88,8 @@ The pencil at the bottom switches to edit mode. Drag buttons around, remove them
 </p>
 
 AirPods with each earbud and the case, other Bluetooth devices, Wi‑Fi, Ethernet and VPN, the theme switching on a schedule, finished agents and limit warnings, and another Mac over a Thunderbolt cable. They all drop out as glass under the island. Charging, high temperature and a too-bright screen on battery show in the island itself. On displays without a notch, all notifications open inside the island.
+
+**Cables and drives.** Plug in an external drive over USB or Thunderbolt, and the island draws the cable with the drive's name and connection speed. If the drive can go faster, the cable turns orange and its limit appears next to the speed: “10 Gbps instead of 40 Gbps”. You get the same warning about a weak charger, when your Mac uses more power than the adapter gives: “20 W instead of 34 W”. Turn it off in Settings: Alerts → Cables and drives.
 
 ## Mac stats and quiet fans
 
@@ -160,7 +170,7 @@ The helper only sends the limit percentages and reset times to the island at `12
 
 ## Install
 
-1. Download `NotchIsland-<version>.dmg` from [Releases](../../releases/latest).
+1. Download `NotchIsland-v<version>-<build>.dmg` from [Releases](../../releases/latest).
 2. Open the DMG and drag **NotchIsland** into **Applications**.
 3. Open NotchIsland. macOS will say it can't verify the developer — click **Done**.
 4. Open **System Settings → Privacy & Security** and scroll down to **Security**.
