@@ -22,6 +22,15 @@
 
 ---
 
+## What's new in 7.3
+
+- **A new “Like iPhone” equalizer.** Six bars take their colors from the blurred cover, grow from the center and move with the real sound.
+- **HDR videos no longer collapse the island**, and notifications wait while the drop menu is open.
+- **Better file conversion.** Photos keep their rotation, date and location, SVG files work, and one bad file no longer stops the rest.
+- **Reduce Motion and VoiceOver.** The island, the drop menu and notifications follow the macOS setting, and VoiceOver reads notifications and names the buttons.
+- **Displays without a notch**: short notifications open inside the island instead of as a drop below it.
+- **Fewer background tasks**: the FPS and lid helpers, the equalizer and the browser extension rest when they aren't needed.
+
 ## What's new in 7.2
 
 - **One-click updates.** Click **Install**, and the island downloads the new version, checks its signature, replaces the app and reopens. Works for updates after 7.2.
@@ -60,7 +69,7 @@
   <img src="assets/drop.png" width="900" alt="The glass drop menu and its edit mode">
 </p>
 
-Right-click the island to open the drop. It has Stay Awake, Shelf, speed test and the equalizer, plus live widgets for your Mac, battery and AI agents. Click a widget and its details open right in the drop.
+Right-click the island to open the drop. It has Keep awake, Shelf, speed test and the equalizer, plus live widgets for your Mac, battery and AI agents. Click a widget and its details open right in the drop.
 
 The pencil at the bottom switches to edit mode. Drag buttons around, remove them and add new ones from the gallery: Timer, Stopwatch, Player, Microphone (mutes it system-wide), QR Code, Clipboard, Notes, Color Picker, Screenshot, Appearance, Display (turns the screen off while your Mac stays awake), Processes, Fans and Lid (stay awake with the lid closed). Drag a button's corner or right-click it to make it small, medium, large or full width.
 
@@ -70,7 +79,7 @@ The pencil at the bottom switches to edit mode. Drag buttons around, remove them
   <img src="assets/alerts.png" width="900" alt="Glass drop notifications under the island">
 </p>
 
-AirPods with each earbud and the case, other Bluetooth devices, Wi‑Fi, Ethernet and VPN, the theme switching on a schedule, finished agents and limit warnings, and another Mac over a Thunderbolt cable. They all drop out as glass under the island. Charging, high temperature and a too-bright screen on battery show in the island itself.
+AirPods with each earbud and the case, other Bluetooth devices, Wi‑Fi, Ethernet and VPN, the theme switching on a schedule, finished agents and limit warnings, and another Mac over a Thunderbolt cable. They all drop out as glass under the island. Charging, high temperature and a too-bright screen on battery show in the island itself. On displays without a notch, all notifications open inside the island.
 
 ## Mac stats and quiet fans
 
@@ -134,7 +143,7 @@ The helper only sends the limit percentages and reset times to the island at `12
 
 - **Black or Glass.** The island is black by default. On macOS 26 the Glass style keeps it black at the notch and fades it into clear glass toward the bottom. Flared sides widen toward the top and blend into the screen corner.
 - **Three expand animations:** Pop-up, Bouncy and Smooth.
-- **Settings.** Five sections sit in a glass dock: Island, Music, Activities, Notifications and System. They use pictures instead of lists, and a live island preview on the right shows the result.
+- **Settings.** Five sections sit in a glass dock: Island, Music, Activities, Alerts and System. They use pictures instead of lists, and a live island preview on the right shows the result.
 
 ## More
 
@@ -170,7 +179,7 @@ Why: the app isn't signed with a paid Apple Developer ID yet, so macOS asks you 
 | Hover over the notch | The island grows or expands and shows what's going on |
 | Click the island | Opens the player or the shelf |
 | Right-click the island | Opens the glass drop menu |
-| Two-finger swipe left or right | On the collapsed island with music, skips tracks. On the expanded island, switches pages |
+| Two-finger swipe left or right | Skips tracks on the collapsed island with music |
 | Two-finger swipe up on the island | Hides it into the notch. Hover over the notch to bring it back. A new track brings it back too |
 | Drag a file to the notch | Put it on the shelf, send it via AirDrop or convert it |
 
