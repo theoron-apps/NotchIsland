@@ -22,6 +22,13 @@
 
 ---
 
+## What's new in 7.5
+
+- **The equalizer from Dynamic Island.** The bars move like on iPhone: the same reaction to sound, the same springs, and the same shape and cover colors. The movement matches the original by about 99.67%, but runs smoother, at up to 120 frames per second. The bars are slightly thicker and brighter.
+- **Already on.** The “Like iPhone” style turns on once after the update. To switch back, open Settings: Music → Equalizer.
+- **Brighter colors for songs from YouTube.** The bars take their color only from the cover, not from the dark margins around it.
+- **A more detailed license** in Settings: About.
+
 ## What's new in 7.4
 
 - **Cables and drives.** Plug in an external drive, and the island draws the cable with the drive's name and connection speed. The cable turns orange if the drive can go faster, or if your charger gives less power than your Mac uses.
@@ -251,7 +258,26 @@ Quit NotchIsland (right-click the island → Quit NotchIsland), delete it from A
 
 ## License
 
-NotchIsland is free to download and use. Its source code is not public. © 2026 Theoron.
+© 2026 Theoron. All rights reserved. NotchIsland is free, but it is not open source.
+
+**You may**, free of charge:
+
+- download NotchIsland and use it on any of your Macs, at home or at work;
+- share a link to this page or to [Releases](../../releases);
+- show the app in reviews, articles and videos.
+
+**Without written permission from Theoron, you may not:**
+
+- re-upload, sell, rent or bundle the app, its DMG or any part of them;
+- modify the app or distribute modified versions;
+- decompile, disassemble or otherwise reverse engineer the app, or extract its code, by hand or with automated tools;
+- use its code, texts, images, icons or animations in other products;
+- use the NotchIsland or Theoron name, logo or app icon for another product, or in a way that suggests a connection with Theoron;
+- remove or change copyright notices.
+
+These limits do not apply where the law gives you a right that cannot be waived by a license. If you break these terms, your permission to use NotchIsland ends. The app is provided “as is”, without warranty of any kind; to the extent the law allows, Theoron is not liable for damage arising from its use.
+
+For permission, write to [@TheoronApps](https://t.me/TheoronApps) on Telegram.
 
 ## Trademarks
 
