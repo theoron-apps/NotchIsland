@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=for-the-badge&label=Download&logo=apple&logoColor=white&labelColor=FF6B6B&color=26262C" alt="Download"></a>
+  <a href="https://theoron.app/api/download/notchisland"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=for-the-badge&label=Download&logo=apple&logoColor=white&labelColor=FF6B6B&color=26262C" alt="Download"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=flat-square&label=version&labelColor=26262C&color=3C3C44" alt="version"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/theoron-apps/NotchIsland/total?style=flat-square&label=downloads&labelColor=26262C&color=3C3C44&logo=github&logoColor=white" alt="downloads"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-3C3C44?style=flat-square&labelColor=26262C&logo=apple&logoColor=white" alt="macOS 15+">
@@ -188,7 +188,7 @@ The helper only sends the limit percentages and reset times to the island at `12
 
 ## Install
 
-1. Download `NotchIsland-v<version>-<build>.dmg` from [Releases](../../releases/latest).
+1. Download [`NotchIsland-v<version>-<build>.dmg`](https://theoron.app/api/download/notchisland).
 2. Open the DMG and drag **NotchIsland** into **Applications**.
 3. Open NotchIsland. macOS will say it can't verify the developer — click **Done**.
 4. Open **System Settings → Privacy & Security** and scroll down to **Security**.

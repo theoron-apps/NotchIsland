@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=for-the-badge&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&logo=apple&logoColor=white&labelColor=FF6B6B&color=26262C" alt="Скачать"></a>
+  <a href="https://theoron.app/api/download/notchisland"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=for-the-badge&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&logo=apple&logoColor=white&labelColor=FF6B6B&color=26262C" alt="Скачать"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/NotchIsland?style=flat-square&label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&labelColor=26262C&color=3C3C44" alt="версия"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/theoron-apps/NotchIsland/total?style=flat-square&label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&labelColor=26262C&color=3C3C44&logo=github&logoColor=white" alt="скачиваний"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-3C3C44?style=flat-square&labelColor=26262C&logo=apple&logoColor=white" alt="macOS 15+">
@@ -188,7 +188,7 @@ Cursor и Antigravity не сообщают хукам, что ждут ваше
 
 ## Установка
 
-1. Скачайте `NotchIsland-v<версия>-<сборка>.dmg` на странице [Releases](../../releases/latest).
+1. Скачайте [`NotchIsland-v<версия>-<сборка>.dmg`](https://theoron.app/api/download/notchisland).
 2. Откройте DMG и перетащите **NotchIsland** в **«Программы»**.
 3. Откройте NotchIsland. macOS скажет, что не может проверить разработчика, — нажмите **«Готово»**.
 4. Откройте **«Системные настройки» → «Конфиденциальность и безопасность»** и прокрутите до раздела **«Безопасность»**.
