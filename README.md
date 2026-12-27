@@ -22,6 +22,15 @@
 
 ---
 
+## What's new in 7.6
+
+- **Katharo cleanups under the island.** While [Katharo](https://github.com/theoron-apps/Katharo) cleans your Mac, a drop under the island fills up and ends with how much was removed. Click it to open Katharo. Needs Katharo 1.2 or later.
+- **Every artist on a track.** The player shows all artists of a Spotify track, not just the first one. Long lists scroll.
+- **A quiet voice in calls.** The equalizer bars see your voice even when you speak very quietly or the room is noisy.
+- **One channel or both.** In the “Like iPhone” style you can choose what the bars hear: only the left channel, like iPhone, or both.
+- **The music glow is gone**, along with its settings. The glow that shows an agent is waiting for you stays.
+- **Fixes.** Volume changes while you drag the slider, What's New no longer gets a solid frame on some Macs, and the GPU temperature on MacBook Neo and network speed no longer drop out.
+
 ## What's new in 7.5
 
 - **The equalizer from Dynamic Island.** The bars move like on iPhone: the same reaction to sound, the same springs, and the same shape and cover colors. The movement matches the original by about 99.67%, but runs smoother, at up to 120 frames per second. The bars are slightly thicker and brighter.
@@ -55,7 +64,6 @@
 ## What's new in 7.1
 
 - **A pill in the menu bar** on Macs without a notch and on external displays. The island no longer imitates a notch there or overlaps windows.
-- **The glow follows the island's edge** in every shape, and stays attached to it on the beat.
 - **The process list closes right away** instead of going back to the old stats page, which is gone.
 
 ## What's new in 7.0
@@ -74,7 +82,8 @@
 </p>
 
 - **Any player.** Spotify, Apple Music, YouTube in Safari, Chrome and Brave, podcasts, VLC, IINA, Telegram songs and more. You get the title, time, seeking and playback controls right in the island. With the NotchIsland browser extension, you also see the video frame and the channel.
-- **A live equalizer** that moves with the real sound, plus a glow in the cover's colors.
+- **A live equalizer** that moves with the real sound, in the cover's colors. In the “Like iPhone” style, Settings: Music → Equalizer lets you choose what the bars hear: only the left channel, like iPhone, or both.
+- **All artists.** For Spotify songs, the player shows everyone on the track, and a long list scrolls.
 - **Sneak peek** when a track changes. Swipe two fingers left or right on the collapsed island to skip tracks.
 - **Sound equalizer.** Five bands from 70 Hz bass to 15 kHz air, with presets and Bass punch. Spotify, Apple Music and the system each get their own setting. Calls and apps that use the microphone are left alone.
 
@@ -97,6 +106,8 @@ The pencil at the bottom switches to edit mode. Drag buttons around, remove them
 AirPods with each earbud and the case, other Bluetooth devices, Wi‑Fi, Ethernet and VPN, the theme switching on a schedule, finished agents and limit warnings, and another Mac over a Thunderbolt cable. They all drop out as glass under the island. Charging, high temperature and a too-bright screen on battery show in the island itself. On displays without a notch, all notifications open inside the island.
 
 **Cables and drives.** Plug in an external drive over USB or Thunderbolt, and the island draws the cable with the drive's name and connection speed. If the drive can go faster, the cable turns orange and its limit appears next to the speed: “10 Gbps instead of 40 Gbps”. You get the same warning about a weak charger, when your Mac uses more power than the adapter gives: “20 W instead of 34 W”. Turn it off in Settings: Alerts → Cables and drives.
+
+**Katharo cleanups.** While [Katharo](https://github.com/theoron-apps/Katharo) 1.2 or later cleans your Mac, a separate dark drop hangs under the island: it fills up and shows how much is removed so far, then the total. Clicking it opens Katharo; you can't delete anything or stop a cleanup from the island. Katharo sends only numbers, never file names. Turn it off in **Settings → Activities**.
 
 ## Mac stats and quiet fans
 
@@ -164,7 +175,7 @@ The helper only sends the limit percentages and reset times to the island at `12
 
 ## More
 
-- **Activities.** Timer, stopwatch, Keep Awake and calls with both voices on the equalizer, like on iPhone: the other person in green, you in orange. Up to three activities at once.
+- **Activities.** Timer, stopwatch, Keep Awake and calls with both voices on the equalizer, like on iPhone: the other person in green, you in orange. Your bars move even when you speak quietly; set how sensitive they are with **Microphone sensitivity**. Up to three activities at once.
 - **Shelf.** A file tray with AirDrop, conversion and PDF password removal, clipboard history and a quick note. Drag a file onto the notch to use it.
 - **QR scanner.** Finds QR codes on all your screens, highlights them and offers the right action: open a link, join Wi‑Fi, add a contact, write an email, call, or open a place in Maps. If a code isn't found, draw a frame around it. The screenshot is used only to find the code and is never saved.
 - **Guided tour** on first launch, **What's New** right in the island after every update, and **automatic update checks**.
@@ -246,9 +257,9 @@ Since 7.0 NotchIsland is signed with a permanent Theoron certificate, so Screen 
 
 - The app collects no analytics. It isn't sandboxed since 6.1 — see [Fan control and the sandbox](#fan-control-and-the-sandbox).
 - Clipboard history, notes and settings stay on your Mac.
-- The microphone is used only during a call: the island reads the volume of your voice for the equalizer. The sound is never recorded, saved or sent anywhere. You can turn it off in **Settings → Activities**.
+- The microphone is used only during a call or while you check it with **Test** in Settings: the island reads the volume of your voice for the equalizer. The sound is never recorded, saved or sent anywhere. You can turn it off in **Settings → Activities**.
 - AI agents: hooks send the island only the project folder name, the event and the tool name, through a local link. The office reads chat titles and session state on your Mac from the `~/.claude` and `~/.codex` folders of connected agents, only from the end of the logs. Conversations are never stored or sent anywhere. The browser helper sends only limit percentages and the YouTube video you are watching (title, channel, time) to `127.0.0.1`.
-- Network access is limited to the optional internet speed test (Apple's servers, the same service `networkQuality` uses) the update check against this GitHub repository, which sends nothing about you, and the YouTube video frame from `i.ytimg.com` when the browser extension is on.
+- Network access is limited to the optional internet speed test (Apple's servers, the same service `networkQuality` uses), the update check against this GitHub repository, which sends nothing about you, the public track page on `open.spotify.com` for the full list of artists and the explicit mark when Spotify is playing, and the YouTube video frame from `i.ytimg.com` when the browser extension is on.
 
 ## Uninstall
 
