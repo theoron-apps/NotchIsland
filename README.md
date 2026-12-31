@@ -22,6 +22,14 @@
 
 ---
 
+## What's new in 7.7
+
+- **Works with the Melisma player.** Like songs, set repeat and shuffle, and change the volume of [Melisma](https://github.com/melisma-music/melisma) right in the island. Needs Melisma 1.13 or later.
+- **Aura glow.** While Aura plays in Melisma, light in the cover's colors at the island's lower edge follows the bass. Pick one of four looks or turn it off in Settings: Music → Player.
+- **The empty island is yours to set.** On hover it now just bounces. Settings: Island → Gestures → Empty island lets you choose the clock, the shelf or nothing instead.
+- **A click always expands the island.** The click setting is now only for the second activity: expand it right away or just make it the main one.
+- **Clearer settings.** The Mac microphone with headphones is one choice instead of two switches, and settings that can't work right now explain why.
+
 ## What's new in 7.6
 
 - **Katharo cleanups under the island.** While [Katharo](https://github.com/theoron-apps/Katharo) cleans your Mac, a drop under the island fills up and ends with how much was removed. Click it to open Katharo. Needs Katharo 1.2 or later.
@@ -84,6 +92,7 @@
 - **Any player.** Spotify, Apple Music, YouTube in Safari, Chrome and Brave, podcasts, VLC, IINA, Telegram songs and more. You get the title, time, seeking and playback controls right in the island. With the NotchIsland browser extension, you also see the video frame and the channel.
 - **A live equalizer** that moves with the real sound, in the cover's colors. In the “Like iPhone” style, Settings: Music → Equalizer lets you choose what the bars hear: only the left channel, like iPhone, or both.
 - **All artists.** For Spotify songs, the player shows everyone on the track, and a long list scrolls.
+- **Melisma.** With [Melisma](https://github.com/melisma-music/melisma) 1.13 or later, the island player also has like, volume, repeat and shuffle, and the island glows in the cover's colors while Aura plays.
 - **Sneak peek** when a track changes. Swipe two fingers left or right on the collapsed island to skip tracks.
 - **Sound equalizer.** Five bands from 70 Hz bass to 15 kHz air, with presets and Bass punch. Spotify, Apple Music and the system each get their own setting. Calls and apps that use the microphone are left alone.
 
@@ -204,7 +213,7 @@ Why: the app isn't signed with a paid Apple Developer ID yet, so macOS asks you 
 
 | Action | What happens |
 |---|---|
-| Hover over the notch | The island grows or expands and shows what's going on |
+| Hover over the notch | The island grows or expands and shows what's going on. An empty island bounces; you can choose the clock or the shelf instead |
 | Click the island | Opens the player or the shelf |
 | Right-click the island | Opens the glass drop menu |
 | Two-finger swipe left or right | Skips tracks on the collapsed island with music |
